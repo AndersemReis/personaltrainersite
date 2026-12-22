@@ -1,0 +1,244 @@
+/* CONFIGURAÇÕES GERAIS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    color: #222;
+    background-color: #fff;
+}
+
+h1,
+h2,
+h3,
+button {
+    font-family: 'Montserrat', sans-serif;
+}
+
+.container {
+    max-width: 1280px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* CABEÇALHO */
+
+header {
+    background-color: #14213d;
+    color: #fff;
+    padding: 24px 0;
+}
+
+header .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header h1 {
+    font-size: 28px;
+    font-weight: 800;
+}
+
+header nav ul {
+    list-style: none;
+}
+
+header nav li {
+    display: inline;
+    margin-left: 20px;
+}
+
+header nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+header nav a:hover {
+    color: #fca311;
+}
+
+/* SEÇÕES */
+
+section {
+    padding: 60px 0;
+}
+
+section h2 {
+    font-size: 30px;
+    color: #14213d;
+    margin-bottom: 24px;
+}
+
+section h3 {
+    margin-bottom: 16px;
+}
+
+section p {
+    margin-bottom: 16px;
+    line-height: 1.6;
+}
+
+/* SOBRE MIM */
+
+#about .container {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.personal-photo {
+    width: 45%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* TREINAMENTOS */
+
+#services {
+    background-color: #f5f5f5;
+}
+
+.services-list {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.service {
+    flex: 1;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.service img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 16px;
+}
+
+.service h3 {
+    color: #14213d;
+}
+
+/* CONTATO */
+
+#contact .container {
+    display: block;
+}
+
+.contact-methods {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 32px;
+}
+
+.contact-methods > div {
+    flex: 1;
+    min-width: 0;
+}
+
+form input,
+form textarea,
+form button {
+    display: block;
+    width: 100%;
+    margin-bottom: 12px;
+    padding: 12px;
+    font-size: 14px;
+}
+
+form input,
+form textarea {
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+form textarea {
+    height: 150px;
+    resize: none;
+}
+
+form button {
+    background-color: #fca311;
+    color: #14213d;
+    border: none;
+    border-radius: 5px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: #e59400;
+}
+
+/* REDES SOCIAIS */
+
+.social-links {
+    list-style: none;
+}
+
+.social-links li {
+    display: inline-block;
+    margin-right: 12px;
+}
+
+.social-links img {
+    width: 32px;
+    height: 32px;
+    object-fit: contain;
+}
+
+/* RODAPÉ */
+
+footer {
+    background-color: #14213d;
+    color: #fff;
+    padding: 24px 0;
+    text-align: center;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 768px) {
+
+    header .container {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    header nav li {
+        margin: 0 8px;
+    }
+
+    #about .container {
+        flex-direction: column;
+    }
+
+    .personal-photo {
+        width: 100%;
+    }
+
+    .services-list {
+        flex-direction: column;
+    }
+
+    .contact-methods {
+        flex-direction: column;
+    }
+
+    .contact-methods > div {
+        width: 100%;
+    }
+}
